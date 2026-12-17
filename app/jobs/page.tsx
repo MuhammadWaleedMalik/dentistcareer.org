@@ -178,7 +178,7 @@ export default function JobsPage() {
               </div>
               <div>
                 <label className="block text-sm font-bold text-gray-700 mb-1">Phone Number</label>
-                <Input required value={applyForm.phone} onChange={(e) => setApplyForm({...applyForm, phone: e.target.value})} placeholder="e.g. 555-123-4567" />
+                <Input required value={applyForm.phone} onChange={(e) => setApplyForm({...applyForm, phone: e.target.value})} placeholder="e.g. 12345678" />
               </div>
               <div className="flex gap-4 pt-4">
                 <Button type="submit" className="flex-1 bg-[#339933] text-white hover:bg-green-700">Confirm Application</Button>

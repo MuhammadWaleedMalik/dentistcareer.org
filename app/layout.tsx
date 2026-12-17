@@ -6,7 +6,9 @@ import { Providers } from './providers';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'ADA CareerCenter | Opportunities for Dental Professionals',
+  icons: {"icon":"/dentistcareer.png"},
+
+  title: "dentistcareer",
   description: 'Find your next dental career today.',
 };
 
