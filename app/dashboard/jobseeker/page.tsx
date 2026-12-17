@@ -19,7 +19,7 @@ export default function JobseekerDashboard() {
       router.push('/login');
     } else if (session && (session.user as any).role !== 'jobseeker') {
       router.push(`/dashboard/${(session.user as any).role}`);
-    } else if (session) {
+    } else if (session?.user) {
       setProfileForm({ name: session.user.name || '', profession: '' }); // Pulling dynamic prof needs an expanded user fetch, assume blank on fresh load or cache hit
       
       // Fetch applications purely linked
